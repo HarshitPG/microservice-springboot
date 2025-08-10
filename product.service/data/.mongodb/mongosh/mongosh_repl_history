@@ -1,0 +1,7 @@
+show collections
+db.createCollection("testCollection")
+use product-service
+show dbs
+db.products.find().pretty()
+db.products.insertOne({ name: "Test Product", price: 100 })
+use product-service
